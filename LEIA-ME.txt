@@ -1,0 +1,11 @@
+ALINY VITAL — SITE COMPLETO
+
+Esta cópia contém a versão atual da prévia, incluindo fotos, vídeos, fontes, animações e carrosséis.
+
+Para visualizar, abra index.html no navegador.
+Para hospedar, envie index.html, favicon.png e a pasta assets juntos para a hospedagem.
+Não é necessário instalar dependências ou compilar o site.
+
+O mapa, WhatsApp, Instagram e a fonte Bodoni Moda utilizam serviços externos e precisam de internet. As outras fontes, imagens e vídeos estão incluídos no ZIP.
+
+Este pacote é a versão estática da página, não o projeto de edição do Lovable.
